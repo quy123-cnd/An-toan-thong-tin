@@ -1,0 +1,12 @@
+- Nhóm 6
+- Tên đề tài: Tấn công thám mã trên các hệ mật mã cổ điển: Xây dựng phần mềm 
+tự động giải mã các hệ mật Caesar, Vigenère, Playfair bằng phân tích tần 
+suất.
+- Thành viên nhóm:
+083206008263_Phan Văn Quý_7480201190360
+064206003052_Lê Văn Hòa_7480201190360
+056206000982_Nguyễn Duy Quý_7480201190360
+
+Nhóm trưởng:
+083206008263_Phan Văn Quý_7480201190360
+
